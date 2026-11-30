@@ -1,0 +1,37 @@
+{
+  "Profiles": [
+    {
+      "Name": "Gruvbox",
+      "Guid": "terminal-setup-gruvbox-dark",
+      "Normal Font": "JetBrainsMonoNFM-Regular 12",
+      "Use Non-ASCII Font": false,
+      "Background Color": { "Red Component": 0.1569, "Green Component": 0.1569, "Blue Component": 0.1569, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Foreground Color": { "Red Component": 0.9216, "Green Component": 0.8588, "Blue Component": 0.6980, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Bold Color": { "Red Component": 0.9216, "Green Component": 0.8588, "Blue Component": 0.6980, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Cursor Color": { "Red Component": 0.9216, "Green Component": 0.8588, "Blue Component": 0.6980, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Cursor Text Color": { "Red Component": 0.1569, "Green Component": 0.1569, "Blue Component": 0.1569, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Cursor Guide Color": { "Red Component": 0.2353, "Green Component": 0.2196, "Blue Component": 0.2118, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Selection Color": { "Red Component": 0.4000, "Green Component": 0.3608, "Blue Component": 0.3294, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Selected Text Color": { "Red Component": 0.9216, "Green Component": 0.8588, "Blue Component": 0.6980, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Link Color": { "Red Component": 0.8392, "Green Component": 0.3647, "Blue Component": 0.0549, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Badge Color": { "Red Component": 0.8392, "Green Component": 0.3647, "Blue Component": 0.0549, "Alpha Component": 0.5, "Color Space": "sRGB" },
+      "Tab Color": { "Red Component": 0.1059, "Green Component": 0.1059, "Blue Component": 0.1059, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Ansi 0 Color": { "Red Component": 0.1569, "Green Component": 0.1569, "Blue Component": 0.1569, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Ansi 1 Color": { "Red Component": 0.8000, "Green Component": 0.1412, "Blue Component": 0.1137, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Ansi 2 Color": { "Red Component": 0.5961, "Green Component": 0.5922, "Blue Component": 0.1020, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Ansi 3 Color": { "Red Component": 0.8431, "Green Component": 0.6000, "Blue Component": 0.1294, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Ansi 4 Color": { "Red Component": 0.2706, "Green Component": 0.5216, "Blue Component": 0.5333, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Ansi 5 Color": { "Red Component": 0.6941, "Green Component": 0.3843, "Blue Component": 0.5255, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Ansi 6 Color": { "Red Component": 0.4078, "Green Component": 0.6157, "Blue Component": 0.4157, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Ansi 7 Color": { "Red Component": 0.6588, "Green Component": 0.6000, "Blue Component": 0.5176, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Ansi 8 Color": { "Red Component": 0.5725, "Green Component": 0.5137, "Blue Component": 0.4549, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Ansi 9 Color": { "Red Component": 0.9843, "Green Component": 0.2863, "Blue Component": 0.2039, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Ansi 10 Color": { "Red Component": 0.7216, "Green Component": 0.7333, "Blue Component": 0.1490, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Ansi 11 Color": { "Red Component": 0.9804, "Green Component": 0.7412, "Blue Component": 0.1843, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Ansi 12 Color": { "Red Component": 0.5137, "Green Component": 0.6471, "Blue Component": 0.5961, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Ansi 13 Color": { "Red Component": 0.8275, "Green Component": 0.5255, "Blue Component": 0.6078, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Ansi 14 Color": { "Red Component": 0.5569, "Green Component": 0.7529, "Blue Component": 0.4863, "Alpha Component": 1, "Color Space": "sRGB" },
+      "Ansi 15 Color": { "Red Component": 0.9216, "Green Component": 0.8588, "Blue Component": 0.6980, "Alpha Component": 1, "Color Space": "sRGB" }
+    }
+  ]
+}
