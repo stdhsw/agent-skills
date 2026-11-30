@@ -1,7 +1,7 @@
 # 추천 스킬 목록
 
 이 저장소에 추가하면 좋을 스킬 후보를 정리한 문서입니다.
-이 저장소에 있는 스킬(`git-commit`, `git-pr`, `skill-install`, `vscode-global`)과 `~/.claude/skills`에 설치된 스킬(`nvim-helper`)을 기준으로 골랐습니다.
+이 저장소에 있는 스킬(`git-commit`, `git-pr`, `skill-install`, `vscode-global`, `terminal-setup`)과 `~/.claude/skills`에 설치된 스킬(`nvim-helper`)을 기준으로 골랐습니다.
 특정 언어에 묶인 스킬은 제외했습니다.
 
 우선순위:
@@ -18,7 +18,8 @@
 | `git-commit` | Conventional Commits 형식의 한국어 제목, Why/What 본문, git 트레일러로 커밋 | 완성, 전역 설치됨 |
 | `git-pr` | 한국어 PR 생성, 커밋 분석 기반 머지 방식 추천과 머지 (`github-pr-personal`을 대체) | 완성, 전역 설치됨 |
 | `skill-install` | 이 저장소의 스킬을 `~/.claude/skills`에 심볼릭 링크로 설치·제거, 상태 확인 | 완성, 전역 설치됨 |
-| `vscode-global` | VS Code 전역 설정: 마크다운 색상(편집 화면 + Preview, 도쿄 나이트)과 편집 설정, `cmd+alt+h` 개인 도움말 설치와 내용 관리, 직접 정한 단축키 7개 설치와 추가, 포매터가 설치된 언어(Go·Python·SQL·Shell·JSON·YAML)만 저장 시 자동 정렬 (`vscode-setup`과 `vscode-help`를 합침) | 완성, 전역 설치됨. 이 PC의 VS Code 사용자 설정이 초기화되어 네 기능 모두 다시 적용 필요 |
+| `vscode-global` | VS Code 전역 설정: 마크다운 색상(편집 화면 + Preview, 도쿄 나이트)과 편집 설정, `cmd+alt+h` 개인 도움말 설치와 내용 관리, 직접 정한 단축키 7개 설치와 추가, 포매터가 설치된 언어(Go·Python·SQL·Shell·JSON·YAML)만 저장 시 자동 정렬 (`vscode-setup`과 `vscode-help`를 합침) | 완성, 전역 설치됨. 이 PC에 네 기능 모두 적용됨 |
+| `terminal-setup` | macOS 터미널 환경: Homebrew·iTerm2 설치 확인, Oh My Zsh와 플러그인 4개(zsh-completions, fzf-tab, zsh-autosuggestions, zsh-syntax-highlighting), Starship(Gruvbox Rainbow + 실행 시간), JetBrains Mono Nerd Font, iTerm2 Gruvbox Dynamic Profile, 적용 후 iTerm2 설정 안내 | 완성, 전역 설치됨. 새 맥북에서 실제로 실행해 보지는 않음 |
 
 ---
 
