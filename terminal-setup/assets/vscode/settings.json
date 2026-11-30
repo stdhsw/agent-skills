@@ -1,0 +1,4 @@
+{
+  // 통합 터미널: Starship 아이콘을 그리려면 Nerd Font가 필요 (iTerm2와 같은 글꼴)
+  "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font Mono"
+}

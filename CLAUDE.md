@@ -28,9 +28,9 @@ agent-skills/
 | `git-pr` | 한국어 PR 생성, 커밋 분석 기반 머지 방식 추천과 머지, gh 설치·로그인 안내 |
 | `skill-install` | 이 저장소의 스킬을 `~/.claude/skills`에 링크로 설치·제거, 상태 확인 |
 | `vscode-global` | VS Code 전역 설정: 마크다운 색상(편집 화면 + Preview)과 편집 설정, `cmd+alt+h` 개인 도움말(`~/.config/vscode/HELP.md`) 설치와 내용 관리, 직접 정한 단축키 설치와 추가, 포매터가 설치된 언어만 저장 시 자동 정렬 |
-| `terminal-setup` | macOS 터미널 환경: Homebrew·iTerm2 설치 확인, Oh My Zsh와 플러그인 4개(zsh-completions, fzf-tab, zsh-autosuggestions, zsh-syntax-highlighting), Starship(Gruvbox Rainbow + 실행 시간), JetBrains Mono Nerd Font, iTerm2 Gruvbox Dynamic Profile 설치, 적용 후 iTerm2 설정 안내 |
+| `terminal-setup` | macOS 터미널 환경: Homebrew·iTerm2 설치 확인, Oh My Zsh와 플러그인 4개(zsh-completions, fzf-tab, zsh-autosuggestions, zsh-syntax-highlighting), Starship(Gruvbox Rainbow + 실행 시간), JetBrains Mono Nerd Font, iTerm2 Gruvbox Dynamic Profile 설치, VS Code 통합 터미널 글꼴, 적용 후 iTerm2 설정 안내 |
 
-VS Code 스킬은 범위로 나눕니다. 이 PC의 모든 프로젝트에 적용하는 설정(사용자 `settings.json`·`tasks.json`·`keybindings.json`, 로컬 확장)은 `vscode-global`, 특정 프로젝트의 `.vscode/` 설정은 앞으로 만들 `vscode-project`가 맡습니다.
+VS Code 스킬은 범위로 나눕니다. 이 PC의 모든 프로젝트에 적용하는 설정(사용자 `settings.json`·`tasks.json`·`keybindings.json`, 로컬 확장)은 `vscode-global`, 특정 프로젝트의 `.vscode/` 설정은 앞으로 만들 `vscode-project`가 맡습니다. 예외로 통합 터미널 글꼴(`terminal.integrated.fontFamily`)은 Starship 프롬프트를 제대로 보이게 하는 설정이라 `terminal-setup`이 맡습니다.
 
 ## 스킬 작성 규칙
 
@@ -61,6 +61,7 @@ VS Code 스킬은 범위로 나눕니다. 이 PC의 모든 프로젝트에 적�
 - `terminal-setup` 설정을 바꾸면 함께 고칩니다:
   - `assets/starship/starship.toml`과 `references/prompt.md`의 "바꾼 곳" 표: 프리셋에서 고친 부분
   - `assets/iterm/gruvbox-profile.json`과 `references/iterm.md`의 템플릿 표: 프로필 이름, 글꼴, 색 출처
+  - `assets/vscode/settings.json`과 `references/vscode.md`의 템플릿: VS Code 터미널 글꼴. 글꼴을 바꾸면 iTerm2 프로필 글꼴도 함께 바꿉니다
   - `assets/zsh/zshrc-snippet.zsh`와 `references/zsh.md`의 설치 표·병합 규칙 표: 테마, 플러그인 목록과 순서, zsh-completions `fpath`
 - 이 PC의 `~/.config/starship.toml`과 iTerm2 Dynamic Profile은 저장소와 링크되지 않은 복사본입니다. 저장소 파일을 바꾸면 `terminal-setup`으로 다시 적용합니다. 반대로 이 PC에서 직접 고쳤으면 저장소 파일에도 반영합니다.
 - 스킬을 추가하거나 상태가 바뀌면 `SKILL_IDEAS.md`의 "만든 스킬" 표와 후보 목록을 갱신합니다.
