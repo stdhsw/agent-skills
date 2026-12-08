@@ -12,7 +12,7 @@ description: >
   "이 단축키 전역에 추가해줘", "저장할 때 자동 정렬", "format on save 설정해줘", "저장하면 포맷되게 해줘",
   "포매터 설정해줘", "파이썬도 저장 시 정렬해줘", "새 PC에 vscode 설정 옮겨줘" 등을 요청할 때 사용하세요.
   VS Code 편집기 설정, 마크다운 색상, 개인 단축키·치트시트, 포매터·코드 정렬을 다루는 맥락이면 적극적으로 사용하세요.
-  특정 프로젝트의 .vscode/ 설정은 vscode-project 스킬이, Neovim은 nvim-helper 스킬이,
+  특정 프로젝트의 .vscode/ 설정은 vscode-project 스킬이,
   통합 터미널 글꼴(Starship 아이콘이 깨지는 문제)은 terminal-setup 스킬이 맡는다.
 ---
 
