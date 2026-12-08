@@ -1,7 +1,7 @@
 # 추천 스킬 목록
 
 이 저장소에 추가하면 좋을 스킬 후보를 정리한 문서입니다.
-이 저장소에 있는 스킬(`git-commit`, `git-pr`, `skill-install`, `vscode-global`, `terminal-setup`)과 `~/.claude/skills`에 설치된 스킬(`nvim-helper`)을 기준으로 골랐습니다.
+이 저장소에 있는 스킬(`git-commit`, `git-pr`, `skill-install`, `vscode-global`, `terminal-setup`)을 기준으로 골랐습니다.
 특정 언어에 묶인 스킬은 제외했습니다.
 
 우선순위:
